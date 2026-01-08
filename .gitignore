@@ -1,0 +1,5 @@
+assist_env/
+__pycache__/
+*.mp3
+*.pt
+*.txt
